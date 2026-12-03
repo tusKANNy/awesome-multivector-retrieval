@@ -260,6 +260,11 @@ An extensive and commented list of resources on late-interaction multivector ret
 	arXiv, 2026<br>
 	📄 [paper](https://arxiv.org/abs/2609.07561)
 
+- *Simple Linear Corrections for Compression in Late Interaction*<br>
+	Mihir Agarwal, Sabyasachi Basu, Viraj Agrawal<br>
+	arXiv, 2026<br>
+	📄 [paper](https://arxiv.org/abs/2610.14196)
+
 - *Generative Late-Interaction Embeddings For Visual Document Retrieval*<br>
 	Mohamed Eltahir, Talal Aloushan, Rose Khairoalsendi, Jana Shata, Mohammed Alhassan, Leen Alrehaili, Tanveer Hussain, Naeemullah Khan<br>
 	arXiv, 2026<br>
@@ -274,6 +279,11 @@ An extensive and commented list of resources on late-interaction multivector ret
 	Anirudh Lakhotia, Nischal Helagally Shantharaju<br>
 	ReNeuIR Workshop, 2026<br>
 	📄 [paper](https://anirudhlakhotia.com/assets/pdf/subbit_multivector_retrieval.pdf) | 🛠️ [code](https://github.com/anirudhlakhotia/subbit-multivector-retrieval)
+
+- *FLINT: Fixed-budget Late Interaction*<br>
+	Himank Handa, Negar Arabzadeh, Matei Zaharia<br>
+	arXiv, 2026<br>
+	📄 [paper](https://arxiv.org/abs/2610.27273) | 🛠️ [code](https://github.com/hmk55555/FLINT)
 
 ### Multimodal & Vision
 
@@ -422,6 +432,11 @@ An extensive and commented list of resources on late-interaction multivector ret
 	Kishen N Gowda, Laxman Dhulipala, Lars Gottesbüren, Rajesh Jayaram<br>
 	arXiv, 2026<br>
 	📄 [paper](https://arxiv.org/abs/2611.09040)
+
+- *ColPiPNN: Lifting Partition-Based Graph Construction for Scalable Multi-Vector Retrieval*<br>
+	Kishen N Gowda, Laxman Dhulipala, Lars Gottesbüren, Rajesh Jayaram, Tobias Rubel, Richard Wen<br>
+	arXiv, 2026<br>
+	📄 [paper](https://arxiv.org/abs/2612.02602)
 
 ### Scoring Kernels
 
@@ -582,6 +597,9 @@ An extensive and commented list of resources on late-interaction multivector ret
 
 - [DataScience-UIBK/uibk-embedding-v1](https://huggingface.co/DataScience-UIBK/uibk-embedding-v1)<br>
 	*English hybrid retriever (179M, ModernBERT-based) that stores its dense embedding inside the 128-dim token-vector list, so one MaxSim search over one index scores both, reporting 59.79 average nDCG@10 on BEIR.*
+
+- [himankhanda/flint-bert-base](https://huggingface.co/himankhanda/flint-bert-base) / [himankhanda/flint-modernbert-large-v16](https://huggingface.co/himankhanda/flint-modernbert-large-v16) / [himankhanda/flint-modernbert-large-v32](https://huggingface.co/himankhanda/flint-modernbert-large-v32) / [himankhanda/flint-modernbert-large-v64](https://huggingface.co/himankhanda/flint-modernbert-large-v64)<br>
+	*FLINT checkpoints (BERT-base with V=32; ModernBERT-large with V=16, 32, 64) that pool both queries and documents to a fixed number V of vectors for MaxSim scoring.*
 
 ### Specialized / Domain
 
