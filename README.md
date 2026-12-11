@@ -128,6 +128,11 @@ An extensive and commented list of resources on late-interaction multivector ret
 	Blog, 2026<br>
 	📝 [blog](https://huggingface.co/blog/abdoelsayed/uibk-embedding-v1)
 
+- *ItColBERT: An Italian-Specialised Late-Interaction Retriever*<br>
+	Enrico Nello<br>
+	arXiv, 2026<br>
+	📄 [paper](https://arxiv.org/abs/2609.26856) | 🛠️ [code](https://github.com/enricollen/it-colbert)
+
 ### Compression & Token Pruning
 
 - *Compact Token Representations with Contextual Quantization for Efficient Document Re-ranking*<br>
@@ -438,6 +443,16 @@ An extensive and commented list of resources on late-interaction multivector ret
 	arXiv, 2026<br>
 	📄 [paper](https://arxiv.org/abs/2612.02602)
 
+- *MARS: Multi-Vector Retrieval with Fine-Grained Filtering on CPUs and SSDs*<br>
+	Juelin Liu, Yanqi Chen, Qi Qi, Alexandra Meliou, Marco Serafini<br>
+	arXiv, 2026<br>
+	📄 [paper](https://arxiv.org/abs/2612.04573)
+
+- *SiftMax: Progressive MaxSim Reranking with Quantization Bounds for Multi-vector Retrieval*<br>
+	Ximu Zeng, Yutong Gou, Boyuan Wu, Alexandr Guzhva, Li Liu, Themis Palpanas, Kai Zheng, Cheng Long<br>
+	arXiv, 2026<br>
+	📄 [paper](https://arxiv.org/abs/2612.00706) | 🛠️ [code](https://github.com/SimoneZeng/siftmax_repo)
+
 ### Scoring Kernels
 
 - *Col-Bandit: Query-Time Top-K Estimation for Late-Interaction Retrieval*<br>
@@ -486,6 +501,11 @@ An extensive and commented list of resources on late-interaction multivector ret
 	Xiao Wang, Chuting Yu, Minghan Li, Binci Yang, Hang Li, Ben He<br>
 	SSRN, 2026<br>
 	📄 [paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7412000)
+
+- *MaxSim Is Not One Function: LIRK-Bench, a Benchmark of CPU Late-Interaction Kernels for ColBERT-Style Reranking*<br>
+	Marko Sladojević, Marko Arsenović<br>
+	arXiv, 2026<br>
+	📄 [paper](https://arxiv.org/abs/2612.13986) | 🛠️ [code](https://github.com/mrsladoje/sweet-search)
 
 ## Software Libraries
 
@@ -623,6 +643,9 @@ An extensive and commented list of resources on late-interaction multivector ret
 
 - [runelab-ai/Vor-LateEmbed-TR-0.6B-v1](https://huggingface.co/runelab-ai/Vor-LateEmbed-TR-0.6B-v1)<br>
 	*Turkish late-interaction retriever (0.6B, fine-tuned from perplexity-ai/pplx-embed-v2-late-0.6b), reporting 38.17 average nDCG@10 on the five TurkColBERT Turkish test sets, up from 36.54 for its base model.*
+
+- [enricollen/ItColBERT](https://huggingface.co/enricollen/ItColBERT)<br>
+	*Italian late-interaction retriever (135M, Italian-ModernBERT-based) with 128-dim token vectors, trained with contrastive learning then distillation from mxbai-rerank-large-v2; the card reports paired significance tests against 7 baselines.*
 
 ### Multimodal & Vision
 
