@@ -24,7 +24,8 @@ An extensive and commented list of resources on late-interaction multivector ret
 	- [General-Purpose](#general-purpose)
 	- [Specialized / Domain](#specialized--domain)
 	- [Multimodal \& Vision](#multimodal--vision-1)
-- [Datasets and Encodings](#datasets-and-encodings)
+- <details><summary><a href="#datasets-and-encodings">Datasets and Encodings</a></summary>
+
 	- [`NFCorpus`](#nfcorpus)
 	- [`SciFact`](#scifact)
 	- [`ArguAna`](#arguana)
@@ -35,6 +36,8 @@ An extensive and commented list of resources on late-interaction multivector ret
 	- [`LoTTE-pooled`](#lotte-pooled)
 	- [`MS MARCO v1`](#ms-marco-v1)
 	- [`ViDoRe v3`](#vidore-v3)
+
+	</details>
 - [Multimedia Resources](#multimedia-resources)
 
 ## Models
